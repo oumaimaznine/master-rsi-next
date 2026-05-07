@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg:       #090910;
+  --surface:  #111118;
+  --surface2: #18181f;
+  --border:   #25253a;
+  --accent:   #7c6fff;
+  --accent2:  #ff6b8a;
+  --green:    #3ddba4;
+  --yellow:   #f5c542;
+  --blue:     #42a5f5;
+  --text:     #eaeaf5;
+  --muted:    #80809a;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;min-height:100vh}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--surface)}
+::-webkit-scrollbar-thumb{background:var(--border);border-radius:3px}
